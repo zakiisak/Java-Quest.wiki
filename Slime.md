@@ -1,0 +1,1 @@
+<img src="https://github.com/zakiisak/Java-Quest/blob/master/res/enemy_sprites/Boar.png" width="20%" image-rendering="pixelated">
